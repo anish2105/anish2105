@@ -25,9 +25,9 @@
 
 > *"Passionate about the intersection of AI and Systems — turning cutting-edge models into robust, low-latency, and fault-tolerant production infrastructure."*
 
-- 🔭 **Focus**: Designing and deploying **production-grade AI systems**, autonomous multi-agent pipelines, and scalable inference engines.
-- ⚡ **Currently Exploring**: High-performance, scalable AI backends, distributed agent graphs, and real-time inference optimization (speculative decoding, quantized serving, and kernel-level speedups).
-- 🧠 **Research & Systems Mentality**: Strong background in foundational deep learning architectures (Transformers, Dual-Tower Encoders) coupled with hands-on systems programming in Python and Go.
+-  **Focus**: Designing and deploying **production-grade AI systems**, autonomous multi-agent pipelines, and scalable inference engines.
+-  **Currently Exploring**: High-performance, scalable AI backends, distributed agent graphs, and real-time inference optimization (speculative decoding, quantized serving, and kernel-level speedups).
+-  **Research & Systems Mentality**: Strong background in foundational deep learning architectures (Transformers, Dual-Tower Encoders) coupled with hands-on systems programming in Python and Go.
 
 ---
 
@@ -78,13 +78,13 @@
 [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
 [![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6A1B9A?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://www.llamaindex.ai/)
 
-#### ⚡ Finetuning & High-Performance Inference
+####  Finetuning & High-Performance Inference
 [![Unsloth](https://img.shields.io/badge/Unsloth-Fast_Finetuning-FF4500?style=for-the-badge&logo=lightning&logoColor=white)](https://github.com/unslothai/unsloth)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
 [![Ollama](https://img.shields.io/badge/Ollama-Local_Inference-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/)
 [![CUDA](https://img.shields.io/badge/CUDA-NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-zone)
 
-#### 🧠 Machine Learning & Deep Learning
+####  Machine Learning & Deep Learning
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
